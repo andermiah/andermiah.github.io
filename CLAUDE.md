@@ -11,4 +11,4 @@ This repo is the GitHub Pages user site for the `andermiah` account. It is serve
 
 ## Resume
 
-- `Jeremiah-Anderson-Resume.pdf` is exported on another machine. Do not edit the PDF here. Ask for a new export.
+- `Jeremiah-Anderson-Resume.pdf` is a copy of `~/code/resume/template/Jeremiah_Anderson_Resume.pdf`. Do not edit the PDF here. Change `resume.html` in that folder, render it again, then copy the PDF here.
