@@ -1,0 +1,20 @@
+# Claude Code's sandbox leaves empty, read-only stand-ins at the paths it
+# guards. This repo is public and is the site itself, so none may be added.
+.env
+.env.*
+\!.env.*
+.bash_profile
+.bashrc
+.profile
+.zprofile
+.zshrc
+.gitconfig
+.gitmodules
+.ripgreprc
+.idea
+.vscode
+.mcp.json
+.claude/
+Cargo.lock
+Gemfile.lock
+.DS_Store
